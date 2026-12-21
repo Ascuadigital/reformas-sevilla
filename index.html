@@ -1,0 +1,234 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reformas Sevilla</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+
+    header {
+      background: #17212b;
+      color: white;
+      padding: 20px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    header h2 {
+      margin: 0;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #e6a23c;
+    }
+
+    .hero {
+      background:
+        linear-gradient(#0008, #0009),
+        url("https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1920");
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 140px 20px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 52px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 22px;
+      margin-bottom: 30px;
+    }
+
+    .boton {
+      display: inline-block;
+      background: #e6a23c;
+      color: #111;
+      padding: 15px 25px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .boton:hover {
+      background: #ffc15c;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .servicios {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      max-width: 1100px;
+      margin: 30px auto;
+    }
+
+    .servicio {
+      background: white;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 2px 10px #0001;
+      transition: transform 0.3s;
+    }
+
+    .servicio:hover {
+      transform: translateY(-8px);
+    }
+
+    .servicio img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .contenido {
+      padding: 20px;
+    }
+
+    #contacto {
+      background: white;
+    }
+
+    footer {
+      background: #17212b;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    @media (max-width: 700px) {
+      .servicios {
+        grid-template-columns: 1fr;
+      }
+
+      header {
+        justify-content: center;
+      }
+
+      h1 {
+        font-size: 32px;
+      }
+
+      .hero {
+        padding: 90px 20px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header id="inicio">
+    <h2>Reformas Sevilla</h2>
+
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Transformamos tu hogar</h1>
+    <p>Reformas integrales en Sevilla.</p>
+    <a class="boton" href="#contacto">
+      Solicitar presupuesto
+    </a>
+  </div>
+
+  <section id="servicios">
+    <h2>Nuestros servicios</h2>
+
+    <div class="servicios">
+
+      <div class="servicio">
+        <img
+          src="https://images.unsplash.com/photo-1620626011761-996317b8d101?w=800"
+          alt="Baño moderno">
+        <div class="contenido">
+          <h3>Reformas de baños</h3>
+          <p>Renovamos tu baño de principio a fin.</p>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <img
+          src="https://images.unsplash.com/photo-1556912172-45b7abe8b7e1?w=800"
+          alt="Cocina moderna">
+        <div class="contenido">
+          <h3>Reformas de cocinas</h3>
+          <p>Diseño y renovación de cocinas.</p>
+        </div>
+      </div>
+
+      <div class="servicio">
+        <img
+          src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=800"
+          alt="Interior de vivienda reformada">
+        <div class="contenido">
+          <h3>Reformas integrales</h3>
+          <p>Renovación completa de viviendas.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  
+<section id="contacto">
+  <h2>Contacta con nosotros</h2>
+  <p>Cuéntanos qué quieres reformar y solicita tu presupuesto.</p>
+
+  <a class="boton"
+     href="https://wa.me/?text=Hola%2C%20quiero%20pedir%20un%20presupuesto%20de%20reforma."
+     target="_blank"
+     rel="noopener noreferrer">
+    Pedir presupuesto por WhatsApp
+  </a>
+</section>
+
+
+  <footer>
+    Reformas Sevilla - Web de demostración
+  </footer>
+
+</body>
+</html>
